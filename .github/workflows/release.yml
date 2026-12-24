@@ -23,7 +23,7 @@ env:
 jobs:
   release:
     name: Build universal macOS app
-    runs-on: macos-latest
+    runs-on: blacksmith-6vcpu-macos-latest
     # A normal release takes about 10 minutes; fail clearly if a step hangs.
     # (This does not cover time spent waiting for a runner.)
     timeout-minutes: 30
