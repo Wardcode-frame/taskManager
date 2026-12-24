@@ -18,7 +18,7 @@ env:
 jobs:
   check:
     name: fmt, clippy, test
-    runs-on: macos-latest
+    runs-on: blacksmith-6vcpu-macos-latest
     defaults:
       run:
         working-directory: app
